@@ -1,0 +1,7 @@
+services:
+  web:
+    image: my-nginx:${BUILD_NUMBER}
+    build: .
+    container_name: my-nginx
+    ports:
+      - "8081:80"
